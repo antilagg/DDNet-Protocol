@@ -1,0 +1,15 @@
+/target/
+/ddnet-source/
+/docs/superpowers/
+/opencode.json
+/.idea/
+/.vscode/
+.env
+.env.*
+*.log
+*.jsonl
+*.pcap
+*.pcapng
+*.rar
+*.zip
+*.tar.gz

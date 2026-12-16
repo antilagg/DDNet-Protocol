@@ -1,0 +1,17 @@
+[package]
+name = "ddnet-afk"
+version = "0.1.0"
+edition = "2021"
+default-run = "ddnet-protocol"
+
+[[bin]]
+name = "ddnet-protocol"
+path = "src/main.rs"
+
+[dependencies]
+md5 = "0.7"
+serde_json = "1"
+ureq = "2.12"
+
+[profile.release]
+opt-level = 2
